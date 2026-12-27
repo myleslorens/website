@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090807">
+  <title>Football Editing — MYLES LORENS</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .edit-hero{max-width:1180px;margin:0 auto;padding:76px 28px 65px;position:relative}
+    .edit-hero h1{font:700 clamp(48px,7vw,82px)/.95 'Space Grotesk',sans-serif;letter-spacing:-3px;margin:20px 0}
+    .edit-hero h1 span{background:linear-gradient(90deg,#ff9653,#ff7c28 65%,#ffb98c);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .edit-hero p{color:#d0b9aa;line-height:1.8;font-size:14px;max-width:560px}
+    .edit-stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
+    .stat-pill{padding:9px 13px;border:1px solid #398cff44;border-radius:30px;background:#301a0c;color:#ffcba9;font-size:10px;font-weight:800;letter-spacing:1px}
+    .edit-wrap{max-width:1124px;margin:0 auto 78px;padding:0 28px}
+    .panel{padding:32px;border:1px solid #398cff55;border-radius:16px;background:linear-gradient(135deg,#392010,#22130a);box-shadow:0 20px 70px #001c4d44;position:relative;overflow:hidden}
+    .panel:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #368dff44;border-radius:50%;right:-65px;top:-85px;box-shadow:0 0 0 25px #368dff0b,0 0 0 50px #368dff08;pointer-events:none}
+    .panel h2{font:600 32px 'Space Grotesk',sans-serif;margin:12px 0}
+    .panel p{color:#c2aa9a;font-size:13px;line-height:1.8;max-width:650px}
+    .mega-button{display:inline-flex;align-items:center;gap:14px;margin-top:16px;padding:15px 22px;border-radius:8px;background:linear-gradient(100deg,#ff7924,#d66014);font-size:13px;font-weight:800;box-shadow:0 12px 35px #1268ff40;transition:.22s}
+    .mega-button:hover{transform:translateY(-4px);box-shadow:0 0 25px #1675ff88}
+    .mega-button span{font-size:18px}
+    .edit-note{font-size:11px!important;color:#a88671!important;margin-top:18px}
+    .tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:25px;position:relative;z-index:1}
+    .tool-card{position:relative;min-height:205px;padding:23px;border:1px solid #398cff44;border-radius:13px;background:linear-gradient(145deg,#341e10,#1d1109);display:flex;flex-direction:column;align-items:flex-start;transition:.23s}
+    .tool-card:hover{transform:translateY(-5px);border-color:#ffa165;box-shadow:0 0 25px #1675ff33}
+    .tool-top{display:flex;align-items:center;gap:13px;margin-bottom:17px}
+    .tool-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,#ae561d,#572d12);border:1px solid #6abaff55;color:#fff2ea;font:800 16px 'Space Grotesk',sans-serif;box-shadow:0 0 20px #1675ff22}
+    .tool-card h3{font:600 23px 'Space Grotesk',sans-serif;margin:0}
+    .tool-card p{color:#c2aa9a;font-size:12px;line-height:1.7;margin:0 0 18px}
+    .tool-link{margin-top:auto;color:#ffb280;font-size:11px;font-weight:800;letter-spacing:.5px}
+    .workflow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+    .workflow-step{padding:18px;border:1px solid #ffffff14;border-radius:10px;background:#27150a}
+    .workflow-step b{display:block;color:#ffb280;font-size:10px;letter-spacing:1.5px;margin-bottom:8px}
+    .workflow-step strong{font:600 17px 'Space Grotesk',sans-serif}
+    .workflow-step span{display:block;color:#c2aa9a;font-size:11px;line-height:1.6;margin-top:7px}
+    @media(max-width:700px){.edit-hero{padding:60px 20px 45px}.edit-wrap{padding:0 18px;margin-bottom:62px}.panel{padding:24px}.panel h2{font-size:27px}.tool-grid{grid-template-columns:1fr}.workflow{grid-template-columns:1fr}}
+  
+/* Low-key creator-night fireworks */
+.edit-hero{isolation:isolate}
+.edit-hero:before,.edit-hero:after{content:"";position:absolute;z-index:-1;width:150px;height:150px;border-radius:50%;pointer-events:none;opacity:.38;background:radial-gradient(circle,#ffc49e 0 1.5px,transparent 2px),conic-gradient(from 0deg,transparent 0 8deg,#4d9dff88 9deg 10deg,transparent 11deg 28deg,#8b9cff77 29deg 30deg,transparent 31deg 48deg,#6bd3ff88 49deg 50deg,transparent 51deg 68deg,#4d9dff88 69deg 70deg,transparent 71deg);mask-image:radial-gradient(circle,transparent 0 13%,#000000 15% 65%,transparent 68%)}
+.edit-hero:before{right:8%;top:42px;animation:spark-drift 7s ease-in-out infinite}
+.edit-hero:after{right:29%;top:160px;width:95px;height:95px;opacity:.22;animation:spark-drift 9s ease-in-out infinite reverse}
+@keyframes spark-drift{0%,100%{transform:scale(.92) rotate(0deg);opacity:.22}50%{transform:scale(1.08) rotate(18deg);opacity:.48}}
+.panel{background-image:radial-gradient(circle at 92% 10%,#326bb333,transparent 25%),linear-gradient(135deg,#392010,#22130a)}
+.tool-card:after{content:"✦";position:absolute;right:18px;top:15px;color:#8dcaff55;font-size:22px;text-shadow:0 0 18px #64baff66}
+@media(prefers-reduced-motion:reduce){.edit-hero:before,.edit-hero:after{animation:none}}
+.check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px;position:relative;z-index:1}.check-grid label{display:flex;align-items:center;gap:10px;padding:13px;border:1px solid #ffffff16;border-radius:8px;background:#261409;color:#e0c7b7;font-size:11px}.check-grid input{accent-color:#ff7b27;width:16px;height:16px}@media(max-width:700px){.check-grid{grid-template-columns:1fr}}
+</style>
+
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="galaxy.css"><link rel="stylesheet" href="orange-overrides.css"></head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">M</span> MYLES LORENS</a>
+    <nav><a href="index.html">Home</a><a href="player-career.html">PCM</a><a href="games.html">Games</a><a href="editing.html">Editing</a><a href="about.html">About</a></nav>
+    <a class="nav-cta" href="https://discord.gg/qdG8k3gqeT" target="_blank" rel="noopener noreferrer">Join Discord <span>↗</span></a>
+  </header>
+  <main><section class="galaxy-feature"><div><b>CREATOR TOOLKIT / EXPANDED</b><h2>BUILD YOUR<br>OWN STYLE.</h2><p>More tools for motion, thumbnails, sound and the final cut.</p></div><div><b>MORE TO EXPLORE</b><p><a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve — colour & editing ↗</a><br><a href="https://www.photopea.com/">Photopea — thumbnails ↗</a><br><a href="https://www.blender.org/">Blender — 3D motion ↗</a><br><a href="https://www.audacityteam.org/">Audacity — audio ↗</a></p></div></section>
+    <section class="edit-hero">
+      <div class="eyebrow"><span class="pulse"></span> MYLES LORENS / FOOTBALL EDITING</div>
+      <h1>MAKE YOUR<br><span>EDITS HIT.</span></h1>
+      <p>Everything for your next football edit: presets, editing apps, creative tools and inspiration. Build your style, experiment with effects and make every clip count.</p>
+      <div class="edit-stats"><span class="stat-pill">PRESETS</span><span class="stat-pill">MOBILE EDITING</span><span class="stat-pill">DESKTOP EDITING</span><span class="stat-pill">FOOTBALL CONTENT</span></div>
+    </section>
+
+    <section class="edit-wrap" id="presets">
+      <div class="panel">
+        <div class="eyebrow">01 / THE MYLES LORENS PACK</div>
+        <h2>My Football Editing Presets</h2>
+        <p>Get the preset collection from the MEGA folder. Open the pack to view the files and download the resources.</p>
+        <a class="mega-button" href="https://mega.nz/folder/f6pglLzK#H9ER95XYgQSncXevITxHaw" target="_blank" rel="noopener noreferrer">Open preset pack on MEGA <span>↗</span></a>
+        <p class="edit-note">MEGA opens in a new tab. Download availability and file access are managed by MEGA.</p>
+      </div>
+    </section>
+
+    <section class="edit-wrap" id="apps">
+      <div class="panel">
+        <div class="eyebrow">02 / YOUR CREATOR TOOLKIT</div>
+        <h2>Choose your <span style="color:#ffab75">editing weapon.</span></h2>
+        <p>Whether you edit on your phone or PC, these official app pages are good places to start.</p>
+        <div class="tool-grid">
+          <a class="tool-card" href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer">
+            <div class="tool-top"><span class="tool-icon">C</span><h3>CapCut</h3></div>
+            <p>Quick edits, clean cuts, captions, effects and a smooth mobile or desktop workflow.</p>
+            <span class="tool-link">VISIT CAPCUT ↗</span>
+          </a>
+          <a class="tool-card" href="https://alightmotion.com/" target="_blank" rel="noopener noreferrer">
+            <div class="tool-top"><span class="tool-icon">AM</span><h3>Alight Motion</h3></div>
+            <p>Motion graphics, keyframes, layering and animated effects for mobile creators.</p>
+            <span class="tool-link">VISIT ALIGHT MOTION ↗</span>
+          </a>
+          <a class="tool-card" href="https://www.adobe.com/products/aftereffects.html" target="_blank" rel="noopener noreferrer">
+            <div class="tool-top"><span class="tool-icon">Ae</span><h3>After Effects</h3></div>
+            <p>Advanced compositing, motion design, visual effects and detailed desktop edits.</p>
+            <span class="tool-link">EXPLORE AFTER EFFECTS ↗</span>
+          </a>
+          <a class="tool-card" href="https://discord.gg/lofix" target="_blank" rel="noopener noreferrer">
+            <div class="tool-top"><span class="tool-icon">L</span><h3>Lofix Discord</h3></div>
+            <p>Join the Lofix Discord community to download AE, as shared by the community.</p>
+            <span class="tool-link">JOIN LOFIX ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="edit-wrap" id="workflow">
+      <div class="panel">
+        <div class="eyebrow">03 / THE EDITING FORMULA</div>
+        <h2>From raw clip to <span style="color:#ffab75">final upload.</span></h2>
+        <div class="workflow">
+          <div class="workflow-step"><b>STEP 01</b><strong>Build the base</strong><span>Pick your best clips, arrange the timing and make the beat feel natural.</span></div>
+          <div class="workflow-step"><b>STEP 02</b><strong>Add your style</strong><span>Use motion, transitions and colour consistently. Keep the football moment clear.</span></div>
+          <div class="workflow-step"><b>STEP 03</b><strong>Polish & export</strong><span>Check sharpness, pacing and audio before exporting in the right format for your platform.</span></div>
+        </div>
+      </div>
+    </section>
+  
+<section class="edit-wrap" id="creator-checklist">
+ <div class="panel">
+  <div class="eyebrow"><span class="pulse"></span> QUICK CREATOR CHECKLIST</div>
+  <h2>Before you export.</h2>
+  <p>A few small checks can make a football edit feel much more polished. Tick them off as you finish your project.</p>
+  <div class="check-grid">
+   <label><input type="checkbox"> The first second has a strong hook</label>
+   <label><input type="checkbox"> Clips are synced to the beat</label>
+   <label><input type="checkbox"> Text is readable on a phone</label>
+   <label><input type="checkbox"> Effects support the moment</label>
+   <label><input type="checkbox"> Audio levels are balanced</label>
+   <label><input type="checkbox"> Export is checked before posting</label>
+  </div>
+ </div>
+</section>
+</main>
+  <footer><a class="brand" href="index.html"><span class="brand-mark">M</span> MYLES LORENS</a><span>Football culture. Creative energy.</span><span>© 2026 MYLES LORENS</span></footer>
+</body>
+</html>

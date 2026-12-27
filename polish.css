@@ -1,0 +1,113 @@
+/* MYLES LORENS — creator-platform visual refresh
+   Inspired by clean editorial tool directories and modern creator workspaces.
+   Existing page content and interactions remain intact. */
+:root {
+  --bg: #0b0d0b !important;
+  --panel: #141914 !important;
+  --blue: #c5f36a !important;
+  --cyan: #e6bd70 !important;
+  --white: #f5f5ed !important;
+  --muted: #a6ada0 !important;
+  --accent: #c5f36a;
+  --accent-soft: #e6bd70;
+  --line: rgba(222, 237, 201, .13);
+}
+html { scroll-behavior: smooth; }
+body {
+  background:
+    radial-gradient(ellipse at 82% 0%, rgba(166, 205, 87, .10), transparent 34%),
+    radial-gradient(ellipse at 4% 44%, rgba(230, 189, 112, .055), transparent 30%),
+    #0b0d0b !important;
+  color: #f5f5ed !important;
+}
+::selection { background: #c5f36a; color: #11150d; }
+a { text-underline-offset: 4px; }
+.topbar {
+  max-width: 1320px !important;
+  height: 78px !important;
+  border-bottom: 1px solid var(--line) !important;
+  backdrop-filter: blur(18px);
+}
+.brand { letter-spacing: 1.8px !important; }
+.brand-mark {
+  color: #10150b !important;
+  background: linear-gradient(145deg, #ddff91, #a5d64d) !important;
+  box-shadow: 0 0 28px rgba(197,243,106,.22) !important;
+  border-radius: 10px !important;
+}
+.topbar nav { gap: clamp(16px, 2.7vw, 36px) !important; }
+.topbar nav a { transition: color .2s ease, opacity .2s ease; }
+.topbar nav a:hover, .topbar nav a:focus-visible { color: #d7ff8b !important; }
+.nav-cta {
+  color: #10150b !important;
+  background: #c5f36a !important;
+  border: 1px solid #c5f36a !important;
+  border-radius: 999px !important;
+  box-shadow: 0 8px 26px rgba(197,243,106,.12) !important;
+}
+.nav-cta span { color: #263316 !important; }
+.eyebrow { color: #c5f36a !important; }
+.pulse { background: #c5f36a !important; box-shadow: 0 0 12px rgba(197,243,106,.7) !important; }
+.hero h1 span, .section-heading h2 span, .about h2 span {
+  background: linear-gradient(100deg, #d9ff91 0%, #c5f36a 52%, #e6bd70 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+}
+.primary-btn {
+  color: #10150b !important;
+  background: linear-gradient(105deg, #d9ff91, #b6e65b) !important;
+  border: 1px solid rgba(226,255,177,.55) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 12px 32px rgba(166,210,82,.18) !important;
+}
+.primary-btn span { color: #283817 !important; }
+.discord-btn {
+  color: #f5f5ed !important;
+  border: 1px solid rgba(230,189,112,.38) !important;
+  background: linear-gradient(120deg, rgba(230,189,112,.12), rgba(255,255,255,.035)) !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+}
+.discord-mark { background: #c5f36a !important; color: #12170c !important; }
+.discord-btn b { color: #e6bd70 !important; }
+.glow-one, .glow-two {
+  background: #a6cd57 !important;
+  opacity: .10 !important;
+}
+.category-card {
+  border: 1px solid rgba(221,241,188,.18) !important;
+  border-radius: 18px !important;
+  background: #1a1614 !important;
+  box-shadow: 0 22px 65px rgba(0,0,0,.32) !important;
+}
+.category-card:hover {
+  border-color: rgba(197,243,106,.55) !important;
+  box-shadow: 0 25px 70px rgba(0,0,0,.42), 0 0 0 1px rgba(197,243,106,.10) !important;
+}
+.card-kicker { color: #d9ff91 !important; }
+.card-link {
+  color: #f5f5ed !important;
+  border: 1px solid rgba(197,243,106,.42) !important;
+  background: rgba(14,20,12,.76) !important;
+  border-radius: 8px !important;
+}
+.card-link b { color: #c5f36a !important; }
+.about, .home-stat, .feature-inner {
+  border-color: rgba(222,237,201,.13) !important;
+  background: linear-gradient(135deg, rgba(25,32,22,.96), rgba(14,18,14,.96)) !important;
+  border-radius: 16px !important;
+}
+.about-icon { background: rgba(197,243,106,.13) !important; color: #d9ff91 !important; }
+.home-stat strong { color: #d9ff91 !important; }
+.feature-inner { border-color: rgba(197,243,106,.22) !important; }
+.feature-inner:after { color: #c5f36a !important; }
+footer { border-top-color: var(--line) !important; }
+button, input, select, textarea { accent-color: #c5f36a; }
+:focus-visible { outline: 2px solid #d9ff91 !important; outline-offset: 3px; }
+hr { border-color: var(--line); }
+@media (max-width: 700px) {
+  .topbar { background: rgba(11,13,11,.82); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}

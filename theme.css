@@ -1,0 +1,177 @@
+/* MYLES LORENS — ORANGE GALAXY EDITION
+   Shared visual system applied to every page. */
+:root {
+  color-scheme: dark;
+  --bg: #090807;
+  --panel: #17120f;
+  --white: #f5f0e8;
+  --muted: #b7aaa0;
+  --blue: #ff762e;
+  --cyan: #e7b65e;
+  --accent: #ff762e;
+  --accent-silver: #c7c9cc;
+  --accent-gold: #e7b65e;
+  --line: rgba(231, 182, 94, .22);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  color: var(--white) !important;
+  background-color: #090807 !important;
+  background-image:
+    radial-gradient(ellipse at 76% 9%, rgba(255,104,30,.24) 0%, transparent 33%),
+    radial-gradient(ellipse at 12% 35%, rgba(179,75,25,.18) 0%, transparent 31%),
+    radial-gradient(ellipse at 88% 73%, rgba(231,182,94,.12) 0%, transparent 28%),
+    radial-gradient(ellipse at 42% 100%, rgba(117,53,27,.16) 0%, transparent 38%),
+    linear-gradient(145deg, #090807 0%, #17100c 48%, #080807 100%) !important;
+  background-attachment: fixed !important;
+  position: relative;
+  isolation: isolate;
+}
+/* Smoky black orbital ribbons and warm nebula glow */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -18%;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .48;
+  background:
+    radial-gradient(ellipse at 20% 28%, transparent 0 17%, rgba(0,0,0,.78) 17.3% 18.2%, transparent 18.7% 25%, rgba(0,0,0,.55) 25.3% 26%, transparent 26.5%),
+    radial-gradient(ellipse at 82% 64%, transparent 0 15%, rgba(0,0,0,.78) 15.3% 16.3%, transparent 16.8% 23%, rgba(0,0,0,.48) 23.3% 24%, transparent 24.5%),
+    conic-gradient(from 25deg at 73% 25%, transparent 0deg 48deg, rgba(255,126,43,.12) 56deg, transparent 75deg 180deg, rgba(0,0,0,.26) 205deg, transparent 235deg);
+  filter: blur(1px);
+  transform: rotate(-8deg);
+}
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .45;
+  background-image:
+    radial-gradient(1px 1px at 8% 18%, #f6d69b 98%, transparent),
+    radial-gradient(1px 1px at 22% 72%, #d7d9dc 98%, transparent),
+    radial-gradient(1.5px 1.5px at 46% 13%, #ffb36b 98%, transparent),
+    radial-gradient(1px 1px at 67% 39%, #f5e5c9 98%, transparent),
+    radial-gradient(1px 1px at 89% 19%, #ff9a54 98%, transparent),
+    radial-gradient(1px 1px at 78% 84%, #d7d9dc 98%, transparent),
+    radial-gradient(1px 1px at 34% 91%, #e7b65e 98%, transparent);
+  background-size: 310px 260px, 370px 330px, 420px 360px, 280px 310px, 360px 290px, 410px 350px, 330px 300px;
+}
+.topbar, header.topbar {
+  border-bottom: 1px solid rgba(231,182,94,.20) !important;
+  background: linear-gradient(90deg, rgba(10,9,8,.84), rgba(31,18,11,.72), rgba(10,9,8,.84)) !important;
+  backdrop-filter: blur(18px);
+}
+.brand, footer .brand { color: #f5f0e8 !important; }
+.brand-mark {
+  color: #17100b !important;
+  background: linear-gradient(145deg, #ffd08a, #ff762e 65%, #b84d1c) !important;
+  border: 1px solid rgba(255,220,168,.55) !important;
+  box-shadow: 0 0 24px rgba(255,112,39,.32), inset 0 1px rgba(255,255,255,.5) !important;
+}
+nav, .topbar nav { color: #c7c9cc !important; }
+nav a:hover, .topbar nav a:hover { color: #ffc078 !important; }
+.nav-cta {
+  color: #17100b !important;
+  background: linear-gradient(110deg, #ffc477, #e7b65e) !important;
+  border: 1px solid rgba(255,225,174,.7) !important;
+  box-shadow: 0 8px 26px rgba(231,182,94,.17) !important;
+}
+.nav-cta span { color: #6d371b !important; }
+.eyebrow, .card-kicker, .number, .about-card .num {
+  color: #ffad68 !important;
+}
+.pulse {
+  background: #ff762e !important;
+  box-shadow: 0 0 12px rgba(255,118,46,.8) !important;
+}
+h1 span, h1 .gradient, .gradient,
+.hero h1 span, .section-heading h2 span, .about h2 span,
+.about-hero h1 span, .edit-hero h1 span {
+  background: linear-gradient(100deg, #ff8a43 0%, #ffc477 38%, #d5d8dc 66%, #e7b65e 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+p, .hero-copy, .about-hero p, .edit-hero p, .panel p,
+.tool-card p, .workflow-step span, .about-card p, .about-cta p {
+  color: #b7aaa0 !important;
+}
+.primary-btn, .mega-button {
+  color: #1b1009 !important;
+  background: linear-gradient(110deg, #ff8a43, #ffb66c 54%, #e7b65e) !important;
+  border: 1px solid rgba(255,220,177,.55) !important;
+  box-shadow: 0 12px 34px rgba(255,105,35,.23), inset 0 1px rgba(255,255,255,.35) !important;
+}
+.primary-btn span, .mega-button span { color: #54270f !important; }
+.discord-btn {
+  color: #f5f0e8 !important;
+  border: 1px solid rgba(199,201,204,.42) !important;
+  background: linear-gradient(120deg, rgba(199,201,204,.14), rgba(231,182,94,.10), rgba(0,0,0,.35)) !important;
+  box-shadow: inset 0 1px rgba(255,255,255,.07) !important;
+}
+.discord-mark { color: #1a100b !important; background: linear-gradient(135deg,#d9dcdf,#aeb3b9) !important; }
+.discord-btn b, .nav-cta span { color: #e7b65e !important; }
+.category-card, .about-card, .panel, .tool-card, .card, .home-stat,
+.feature-inner, .about-cta, .stat, .workflow-step {
+  border-color: rgba(199,201,204,.22) !important;
+  background: linear-gradient(145deg, rgba(35,24,17,.96), rgba(13,12,11,.97)) !important;
+  box-shadow: 0 18px 55px rgba(0,0,0,.34), inset 0 1px rgba(255,255,255,.035) !important;
+}
+.category-card:hover, .tool-card:hover, .card:hover {
+  border-color: rgba(255,139,70,.68) !important;
+  box-shadow: 0 18px 50px rgba(0,0,0,.46), 0 0 26px rgba(255,112,39,.13) !important;
+}
+.image-shade {
+  background: linear-gradient(90deg, rgba(8,7,6,.91), rgba(12,9,7,.54) 58%, rgba(8,7,6,.12)),
+              linear-gradient(0deg, rgba(4,4,4,.78), transparent 68%) !important;
+}
+.card-link, .copy, .tool-link, .country, .voiceover {
+  color: #ffc078 !important;
+  border-color: rgba(231,182,94,.42) !important;
+  background-color: rgba(35,20,12,.78) !important;
+}
+.card-link b, .stat b, .home-stat strong, .workflow-step b { color: #e7b65e !important; }
+.tag, .stat-pill {
+  color: #e0e1e2 !important;
+  border-color: rgba(199,201,204,.32) !important;
+  background: linear-gradient(110deg, rgba(199,201,204,.12), rgba(255,118,46,.10)) !important;
+}
+.about-icon, .tool-icon {
+  color: #ffd08a !important;
+  background: linear-gradient(135deg, rgba(255,118,46,.28), rgba(199,201,204,.14)) !important;
+  border: 1px solid rgba(231,182,94,.32) !important;
+  box-shadow: 0 0 20px rgba(255,118,46,.12) !important;
+}
+.switcher, .toolbar, .search, .filter {
+  background: rgba(14,12,10,.88) !important;
+  border-color: rgba(199,201,204,.24) !important;
+}
+.tab { color: #c7c9cc !important; }
+.tab.active {
+  color: #1b1009 !important;
+  background: linear-gradient(110deg,#ff8a43,#e7b65e) !important;
+  box-shadow: 0 8px 24px rgba(255,118,46,.18) !important;
+}
+.search, .filter { color: #f5f0e8 !important; }
+.search:focus, .filter:focus { border-color: #ff9a54 !important; }
+.copy:hover { color: #17100b !important; background: #ffb66c !important; }
+footer {
+  color: #aaa39b !important;
+  border-top: 1px solid rgba(199,201,204,.20) !important;
+}
+.glow, .glow-one, .glow-two {
+  background: #ff762e !important;
+  opacity: .11 !important;
+}
+:focus-visible { outline: 2px solid #ffc477 !important; outline-offset: 3px; }
+button, input, select, textarea { accent-color: #ff762e; }
+@media (max-width: 700px) {
+  .topbar { background: rgba(9,8,7,.92) !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}

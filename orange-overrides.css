@@ -1,0 +1,102 @@
+/* ORANGE GALAXY — final visual system */
+:root{
+ --bg:#090706;--panel:#17100d;--white:#fff4eb;--muted:#c5aa98;
+ --accent:#ff792f;--accent-soft:#ffb36b;--line:rgba(255,145,78,.25);
+}
+html{background:#090706;scroll-behavior:smooth}
+body{
+ color:#fff4eb!important;
+ background-color:#090706!important;
+ background-image:
+  radial-gradient(ellipse at 82% 4%,rgba(255,105,34,.24),transparent 34%),
+  radial-gradient(ellipse at 7% 42%,rgba(159,57,20,.18),transparent 32%),
+  radial-gradient(ellipse at 72% 88%,rgba(255,164,83,.10),transparent 30%),
+  linear-gradient(145deg,#090706,#1a100b 52%,#090706)!important;
+ background-attachment:fixed!important;
+}
+::selection{background:#ff792f;color:#160b06}
+.topbar,header.topbar{
+ border-bottom:1px solid rgba(255,151,91,.2)!important;
+ background:rgba(10,8,7,.82)!important;backdrop-filter:blur(18px)
+}
+.brand,.brand-mark{color:#fff4eb}
+.brand-mark{color:#1b0d06!important;background:linear-gradient(145deg,#ffd09a,#ff792f 65%,#a83f15)!important;box-shadow:0 0 25px #ff792f55!important}
+nav,.topbar nav{color:#e0c7b5!important}
+nav a:hover,.topbar nav a:hover{color:#ffb36b!important}
+.nav-cta,.primary-btn,.mega-button,.tab.active{
+ color:#1b0d06!important;background:linear-gradient(110deg,#ff9b50,#ff7629 58%,#e8a65f)!important;
+ border-color:#ffbd83!important;box-shadow:0 9px 28px #ff762933!important
+}
+.nav-cta span,.primary-btn span,.mega-button span{color:#51240e!important}
+h1 span,h2 span,.gradient,.hero h1 span,.section-heading h2 span,.about h2 span{
+ background:linear-gradient(100deg,#ff8a43,#ffd09a 45%,#ff792f)!important;
+ -webkit-background-clip:text!important;background-clip:text!important;color:transparent!important
+}
+.eyebrow,.card-kicker,.number,.about-card .num,.game-card b{color:#ffad70!important}
+.pulse{background:#ff792f!important;box-shadow:0 0 14px #ff792f!important}
+p,.hero-copy,.about-hero p,.edit-hero p,.panel p,.tool-card p,.workflow-step span,.about-card p,.about-cta p{
+ color:#c5aa98!important
+}
+.category-card,.about-card,.panel,.tool-card,.card,.home-stat,.feature-inner,.about-cta,.stat,.workflow-step,.game-card,.tipbox{
+ border-color:rgba(255,151,91,.24)!important;
+ background:linear-gradient(145deg,rgba(43,25,16,.96),rgba(15,10,8,.98))!important;
+ box-shadow:0 18px 55px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.035)!important
+}
+.category-card:hover,.tool-card:hover,.card:hover,.game-card:hover{
+ border-color:rgba(255,151,91,.72)!important;box-shadow:0 18px 50px #0009,0 0 25px #ff762933!important
+}
+.card-link,.copy,.tool-link,.country,.voiceover,.game-card a{
+ color:#ffc18f!important;border-color:rgba(255,151,91,.42)!important;background-color:rgba(48,25,14,.82)!important
+}
+.discord-btn{color:#fff4eb!important;border:1px solid #ffad7055!important;background:linear-gradient(120deg,#ff8a4320,#0005)!important}
+.discord-mark{background:linear-gradient(135deg,#ffd09a,#ff792f)!important;color:#1b0d06!important}
+.glow-one,.glow-two,.glow.one,.glow.two{background:#ff792f!important;opacity:.13!important}
+.hero:before,.hero:after,.hero-orbit,.orbit-a,.orbit-b{border-color:#ff9b5030!important;box-shadow:0 0 0 22px #ff792f0c,0 0 0 48px #ff792f08!important}
+.search,.filter,.switcher,.toolbar,input,select,textarea{
+ color:#fff1e5!important;background:#1b100b!important;border-color:#754027!important;accent-color:#ff792f!important
+}
+:focus-visible{outline:2px solid #ffb36b!important;outline-offset:3px}
+footer{border-top-color:#ff9b5028!important;color:#b99a86!important}
+.stat b,.home-stat strong,.card-link b{color:#ffb36b!important}
+.tag,.stat-pill{color:#ffd2ae!important;border-color:#ff9b5044!important;background:#351b10!important}
+
+/* Story hub: audio-first, clean player identity cards */
+body:has(.hub) .galaxy-feature{
+ border:1px solid #ff8a434d!important;border-radius:24px!important;
+ background:radial-gradient(ellipse at 85% 20%,#ff762f22,transparent 42%),linear-gradient(120deg,#35190e,#120b08 72%)!important;
+ box-shadow:0 25px 80px #0008,0 0 45px #ff762f12!important
+}
+body:has(.hub) .hero{padding-top:54px}
+body:has(.hub) .hero-art{border:1px solid #ff9b5055!important;box-shadow:0 25px 75px #0009,0 0 45px #ff762f18!important}
+body:has(.hub) .hub{padding-top:35px}
+body:has(.hub) .hub:before{content:"";display:block;height:1px;padding:0;margin:0 0 32px;border:0;background:linear-gradient(90deg,transparent,#ff8a4366,transparent)}
+body:has(.hub) .section-head{align-items:flex-end}
+body:has(.hub) .section-head p{max-width:330px}
+body:has(.hub) .cards{gap:17px}
+body:has(.hub) .card{
+ min-height:170px;padding:24px;border-radius:18px!important;
+ display:flex;flex-direction:column;justify-content:space-between;
+ background:radial-gradient(circle at 100% 0%,#ff8a4318,transparent 40%),linear-gradient(145deg,#28170f,#100b08)!important;
+ border:1px solid #ff9b5030!important
+}
+body:has(.hub) .card:after{border-color:#ff9b5040!important;box-shadow:0 0 0 17px #ff792f0b!important}
+body:has(.hub) .card:before{background:linear-gradient(#ffd09a,#ff792f)!important}
+body:has(.hub) .card h3{font-size:20px;line-height:1.25;color:#fff0e4}
+body:has(.hub) .player-name{font-size:22px;letter-spacing:-.4px;margin:12px 0;color:#fff4eb}
+.audio-card-kicker{font-size:9px;letter-spacing:2px;font-weight:800;color:#ffad70}
+body:has(.hub) .card-actions{justify-content:flex-start;margin-top:22px}
+body:has(.hub) .copy.speak{
+ width:100%;padding:13px 15px;border-radius:10px;font-size:10px;letter-spacing:1px;
+ color:#1b0d06!important;background:linear-gradient(110deg,#ffb36b,#ff792f)!important;
+ border:1px solid #ffd09a!important;box-shadow:0 8px 25px #ff792f25
+}
+body:has(.hub) .copy.speak:hover{transform:translateY(-2px);box-shadow:0 12px 30px #ff792f44!important}
+body:has(.hub) .toolbar{grid-template-columns:1fr 220px auto}
+body:has(.hub) .tipbox{border:1px solid #ff9b5033!important}
+@media(max-width:850px){body:has(.hub) .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+ body:has(.hub) .cards{grid-template-columns:1fr}
+ body:has(.hub) .toolbar{grid-template-columns:1fr 1fr}
+ body:has(.hub) .search{grid-column:1/-1}
+ body:has(.hub) .hero{padding-top:42px}
+}

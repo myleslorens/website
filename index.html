@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090807">
+<meta name="description" content="Myles Lorens — football career mode stories, player ideas and football editing resources.">
+<title>MYLES LORENS — Football Culture & Creativity</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#160d07;--panel:#25160d;--blue:#ff7b27;--cyan:#ffa368;--white:#fff8f4;--muted:#c2aa9a}
+body{background:radial-gradient(ellipse at 75% 4%,#102d5a55,transparent 35%),#160d07}
+.topbar{max-width:1320px;height:82px;position:relative;z-index:5}
+.topbar nav{align-items:center}
+.topbar nav a{padding:10px 0;transition:.2s}
+.topbar nav a:hover{color:#ffb07d;text-shadow:0 0 18px #ff7923}
+.hero{max-width:1320px;min-height:610px;padding:105px 38px 90px;display:flex;align-items:center;isolation:isolate}
+.hero:before{content:"";position:absolute;z-index:-2;right:0;top:24px;width:62%;height:520px;background:linear-gradient(90deg,#160d07 0%,#070b1640 35%,transparent 100%),linear-gradient(0deg,#160d07 0%,transparent 42%),url("assets/pcm-story-hero.webp") center 35%/cover no-repeat;border-radius:22px;opacity:.88;mask-image:linear-gradient(90deg,transparent 0%,#000000 25%,#000000 100%)}
+.hero:after{content:"";position:absolute;z-index:-1;right:7%;bottom:58px;width:270px;height:270px;border:1px solid #65baff38;border-radius:50%;box-shadow:0 0 0 22px #318dff0b,0 0 0 48px #318dff08;pointer-events:none}
+.hero-content{max-width:690px;position:relative;z-index:2}
+.hero h1{font-size:clamp(58px,8vw,104px);letter-spacing:-5px}
+.hero-copy{max-width:500px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.discord-btn{display:inline-flex;align-items:center;gap:12px;padding:15px 19px;border:1px solid #718bff77;border-radius:8px;background:linear-gradient(110deg,#633a20,#3d2211);font-size:13px;font-weight:800;box-shadow:0 10px 30px #243b9c25;transition:.2s}
+.discord-btn:hover{transform:translateY(-3px);border-color:#ffc39c;box-shadow:0 12px 30px #344dba55}
+.discord-mark{display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:#f29458;color:white}
+.hero-note{display:flex;gap:22px;flex-wrap:wrap;margin-top:35px;color:#c3a38e;font-size:10px;letter-spacing:1.6px;font-weight:800}
+.hero-note span:before{content:"✦";color:#ff9f62;margin-right:8px}
+.categories{max-width:1320px;padding-top:32px}
+.section-heading{margin-bottom:24px}
+.category-grid{gap:20px}
+.category-card{height:430px;box-shadow:0 18px 55px #0005}
+.category-card:focus-visible,.primary-btn:focus-visible,.discord-btn:focus-visible{outline:2px solid #ffb88b;outline-offset:4px}
+.about{max-width:1264px;grid-template-columns:58px 1fr 1fr;position:relative;overflow:hidden}
+.about:after{content:"ML";position:absolute;right:24px;bottom:-48px;font:900 160px 'Space Grotesk';color:#ffffff06;pointer-events:none}
+.home-stats{max-width:1264px;margin:0 auto 78px;padding:0 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.home-stat{padding:18px 20px;border:1px solid #ffffff14;border-radius:11px;background:linear-gradient(145deg,#331e10,#21130a)}
+.home-stat strong{display:block;font:700 29px 'Space Grotesk';color:#ffb383}
+.home-stat span{font-size:9px;letter-spacing:1.5px;color:#bba191;font-weight:800}
+.feature-band{max-width:1264px;margin:0 auto 78px;padding:0 28px}
+.feature-inner{padding:30px;border:1px solid #438fff38;border-radius:16px;background:linear-gradient(115deg,#4a2710,#25150b 65%);display:flex;justify-content:space-between;align-items:center;gap:25px;overflow:hidden;position:relative}
+.feature-inner:after{content:"⚽";position:absolute;right:25%;font-size:115px;opacity:.06;transform:rotate(-18deg)}
+.feature-inner h2{font:700 clamp(25px,3vw,38px)/1.1 'Space Grotesk';margin:10px 0}
+.feature-inner p{font-size:12px;color:#d4baaa;line-height:1.7;max-width:570px;margin:0}
+.feature-inner .primary-btn{white-space:nowrap;position:relative;z-index:1}
+footer{max-width:1320px}
+@media(max-width:700px){
+ .topbar{padding:0 18px}.topbar nav{gap:15px;font-size:11px}.topbar .nav-cta{display:none}
+ .hero{min-height:590px;padding:90px 22px 65px}.hero:before{width:100%;height:380px;top:0;opacity:.48;background-position:60% 35%;mask-image:linear-gradient(180deg,#000000 0%,#0008 60%,transparent 100%)}
+ .hero:after{width:150px;height:150px;right:-20px;bottom:40px}.hero h1{font-size:clamp(53px,13vw,78px);letter-spacing:-3px}
+ .home-stats{grid-template-columns:repeat(2,1fr);padding:0 18px;margin-bottom:55px}
+ .feature-band{padding:0 18px;margin-bottom:55px}.feature-inner{align-items:flex-start;flex-direction:column;padding:24px}
+ .about{margin:0 18px 65px}
+}
+@media(max-width:480px){.topbar nav{gap:11px}.topbar nav a{font-size:10px}.brand{font-size:12px}.brand-mark{width:27px;height:27px}.hero-note{gap:12px}}
+</style>
+
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="galaxy.css"><link rel="stylesheet" href="orange-overrides.css"></head>
+<body>
+<div class="glow glow-one"></div><div class="glow glow-two"></div>
+<header class="topbar">
+ <a class="brand" href="index.html"><span class="brand-mark">M</span> MYLES LORENS</a>
+ <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="player-career.html">PCM</a><a href="games.html">Games</a><a href="editing.html">Editing</a><a href="about.html">About</a></nav>
+ <a class="nav-cta" href="https://discord.gg/qdG8k3gqeT" target="_blank" rel="noopener noreferrer">Join community <span>↗</span></a>
+</header>
+<main><section class="galaxy-feature"><div><b>NEW / THE GAME ROOM</b><h2>PLAY IT.<br>MAKE IT YOURS.</h2><p>Discover new games, creative challenges and football stories in one universe.</p><a href="games.html">Enter the game room ↗</a></div></section>
+ <section class="hero">
+  <div class="hero-content">
+   <div class="eyebrow"><span class="pulse"></span> FOOTBALL CULTURE • GAMING • CREATIVITY</div>
+   <h1>CREATE YOUR<br><span>OWN GAME.</span></h1>
+   <p class="hero-copy">Your home for player career mode inspiration, football storylines, player identities and editing resources. Find your next idea and make it your own.</p>
+   <div class="hero-actions">
+    <a class="primary-btn" href="#categories">Explore website <span>→</span></a>
+    <a class="discord-btn" href="https://discord.gg/qdG8k3gqeT" target="_blank" rel="noopener noreferrer"><span class="discord-mark">◈</span> Join the Discord <b>↗</b></a>
+   </div>
+   <div class="hero-note"><span>PLAYER CAREER MODE</span><span>FOOTBALL EDITING</span><span>COMMUNITY</span></div>
+  </div>
+ </section>
+
+ <section class="home-stats" aria-label="Website content">
+  <div class="home-stat"><strong>100</strong><span>STORYLINE IDEAS</span></div>
+  <div class="home-stat"><strong>100</strong><span>PLAYER IDENTITIES</span></div>
+  <div class="home-stat"><strong>30–60s</strong><span>VOICEOVER LENGTH</span></div>
+  <div class="home-stat"><strong>∞</strong><span>CAREER POSSIBILITIES</span></div>
+ </section>
+
+ <section class="categories" id="categories">
+  <div class="section-heading"><div><div class="eyebrow">PICK YOUR LANE</div><h2>Explore <span>WEBSITE.</span></h2></div><p>Two sides of football creativity.<br>One place to find your next idea.</p></div>
+  <div class="category-grid">
+   <a class="category-card pcm-card" href="player-career.html"><img src="assets/pcm-career.webp" alt="Football players celebrating in yellow kits in a stadium"><div class="image-shade"></div><div class="card-content"><span class="card-kicker">01 / FOOTBALL STORIES</span><h3>PLAYER CAREER<br>MODE</h3><p>Build your story. Create your legacy.</p><span class="card-link">Explore PCM <b>↗</b></span></div></a>
+   <a class="category-card editing-card" href="editing.html"><img src="assets/editing-after-effects.jpg" alt="Creative football editing setup"><div class="image-shade"></div><div class="card-content"><span class="card-kicker">02 / CREATOR TOOLS</span><h3>FOOTBALL<br>EDITING</h3><p>Presets, apps, workflows and creative resources.</p><span class="card-link">Explore editing <b>↗</b></span></div></a>
+  </div>
+ </section>
+
+ <section class="feature-band"><div class="feature-inner"><div><div class="eyebrow">YOUR NEXT CAREER STARTS HERE</div><h2>One idea can change<br>your whole save.</h2><p>Choose a storyline, build a player around it, then turn every transfer, rivalry and big match into part of the journey.</p></div><a class="primary-btn" href="player-career.html">Open the Story Hub <span>↗</span></a></div></section>
+
+ <section class="about" id="about"><div class="about-icon">✦</div><div><div class="eyebrow">WELCOME TO MYLES’S WEBSITE</div><h2>Made for the love<br>of the <span>game.</span></h2></div><p>Discover football career mode content and editing resources, all in one place. Explore the website, join the community and make your next football idea happen.</p></section>
+</main>
+<footer><a class="brand" href="index.html"><span class="brand-mark">M</span> MYLES LORENS</a><span>Football culture. Creative energy.</span><span>© 2026 MYLES LORENS</span></footer>
+</body></html>
